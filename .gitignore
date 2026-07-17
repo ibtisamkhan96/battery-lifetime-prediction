@@ -1,0 +1,14 @@
+# Secrets - never commit
+kaggle.json
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (too large / downloaded via Kaggle)
+data/
+*.mat
+*.npy
+*.pkl
