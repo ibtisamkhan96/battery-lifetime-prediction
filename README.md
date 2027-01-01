@@ -90,6 +90,6 @@ Built and run entirely in Google Colab (free tier, T4 GPU only needed for the Py
 
 ## Author
 
-Ibtisam Ahmed Khan, Materials Engineer (BEng GIKI, MSc Tsinghua)
+Ibtisam Ahmed Khan, Materials Engineer (BS in Materials Engineering, GIKI; Master of Engineering Management, Tsinghua University)
 LinkedIn: https://www.linkedin.com/in/ibtisam-ahmed-khan
 GitHub: https://github.com/ibtisamkhan96
